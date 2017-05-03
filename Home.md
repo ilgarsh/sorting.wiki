@@ -17,6 +17,6 @@
 3. [Квадратичная сортировка строк](https://github.com/ilgarsh/sorting/blob/master/tests/ru/mail/polis/sort/valid/SimpleStringSortTest.java)
 4. [Оставшиеся сортировки](https://github.com/ilgarsh/sorting/blob/master/tests/ru/mail/polis/sort/valid/Tester.java)
 ## Бенчмарки
-1. [Поиск k-ой порядковой статистики] (https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/FindKthBench.java)
-2. [Поразрядная сортировка строк] (https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/MSDStringBench.java)
-3. [Оставшиеся сортировки] (https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/AverageTimeBench.java)
+1. [Поиск k-ой порядковой статистики](https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/FindKthBench.java)
+2. [Поразрядная сортировка строк](https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/MSDStringBench.java)
+3. [Оставшиеся сортировки](https://github.com/ilgarsh/sorting/blob/master/src/main/java/ru/mail/polis/bench/AverageTimeBench.java)
